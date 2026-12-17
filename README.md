@@ -79,8 +79,6 @@ Oi! Eu sou o **Matheus Fernandes** (`rotinoM0`). Gosto de construir aplicações
 
 <div align="center">
 
-### obrigado pela visita ✦
-
-feito com 💜 e alguns pixels
+### obrigado pela visita :) ✦
 
 </div>
